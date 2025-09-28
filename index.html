@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>text-render</title>
+    <link href="https://fonts.googleapis.com/css?family=Press+Start+2P:regular" rel="stylesheet" />
     <style>
         * {
             box-sizing: border-box;
@@ -19,6 +20,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
+            font-family: "Press Start 2P";
         }
         h1 {
             color: white;
@@ -41,11 +43,11 @@
 </head>
 <body>
     <div class="main">
-        <h1>I am a <span></span></h1>
+        <h1>I'm a <span></span></h1>
     </div>
     <script>
         const display = document.querySelector("span")
-        const data = ["developer", "Editer", "Creater", "Inverter"]
+        const data = ["Developer.", "Editer.", "Creater.", "Inverter."]
         let count = 0
         let number = 0
         let removing = false;
